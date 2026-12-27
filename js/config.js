@@ -5,7 +5,7 @@
  * All three pages automatically read from this single source of truth.
  */
 const WEDDING_CONFIG = {
-  pageTitle: "Zunaid & Sharveen · Sadeed & Safreen — Save the Date",
+  pageTitle: "Muhammed Shilhoob & Amna Sherin — Save the Date",
 
   introVideo: {
     enabled: true,
@@ -22,45 +22,44 @@ const WEDDING_CONFIG = {
   },
 
   couple: {
-    groomNames: ["Zunaid", "Sadeed"],
-    brideNames: ["Sharveen", "Safreen"],
+    groomNames: ["Muhammed Shilhoob"],
+    brideNames: ["Amna Sherin"],
     pairs: [
-      { groom: "Zunaid", bride: "Sharveen" },
-      { groom: "Sadeed", bride: "Safreen" },
+      { groom: "Muhammed Shilhoob", bride: "Amna Sherin" },
     ],
   },
 
   event: {
-    coverHeading: "WEDDING",
-    leadLine1: "together with our families",
-    leadLine2: "joyfully invite you to celebrate",
-    dateFull: "Wednesday, 23 December 2026",
-    dateUppercase: "WEDNESDAY, 23 DECEMBER 2026",
-    day: "Wednesday",
-    date: "23 December 2026",
-    time: "11:00 AM",
-    dateDots: "23 · 12 · 2026",
-    isoDateTime: "2026-12-23T11:00:00+05:30",
-    durationHours: 4,
+    coverHeading: "NIKKAH",
+    leadLine1: "with the blessings of Allah",
+    leadLine2: "we joyfully invite you to celebrate",
+    dateFull: "Saturday, 23 January 2027",
+    dateUppercase: "SATURDAY, 23 JANUARY 2027",
+    day: "Saturday",
+    date: "23 January 2027",
+    time: "11:30 AM",
+    dateDots: "23 · 01 · 2027",
+    isoDateTime: "2027-01-23T11:30:00+05:30",
+    durationHours: 1,
   },
 
   venue: {
-    name: "Zara Convention Centre",
-    address: "Ganjimata, Kaikamba",
-    mapsUrl: "https://maps.app.goo.gl/uyACWPoVnKaNwzJo9?g_st=ic",
-    mapsEmbedUrl: "https://www.google.com/maps?q=Zara+Convention+Centre,+Ganjimata,+Kaikamba&output=embed",
+    name: "Kakkat thazhe kuni House",
+    address: "Kakkat thazhe kuni (HO), Nadapuram (PO), 673504, Kozhikode",
+    mapsUrl: "https://maps.app.goo.gl/vg2b34ztC1JssKgt7?g_st=ic",
+    mapsEmbedUrl: "https://www.google.com/maps?q=Kakkat+thazhe+kuni+House,+Nadapuram,+673504,+Kozhikode&output=embed",
     mapsLabel: "Open in Google Maps",
   },
 
   pages: {
     page2: {
-      heading: "WEDDING CEREMONY",
+      heading: "NIKKAH CEREMONY",
     },
     page3: {
       // Built from the provided venue & event details; update here when additional details are provided
       heading: "VENUE & LOCATION",
       subLabel: "Join us at",
-      scheduleNote: "Wednesday, 23 December 2026 · 11:00 AM",
+      scheduleNote: "Saturday, 23 January 2027 · 11:30 AM",
     },
   },
 
@@ -121,12 +120,12 @@ const WEDDING_CONFIG = {
       bismillah: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
       heading: "CORDIAL INVITATION",
       intro: "WE CORDIALLY INVITE YOUR ESTEEMED PRESENCE & BLESSINGS WITH FAMILY",
-      occasion: "ON THE AUSPICIOUS OCCASION OF THE MARRIAGE OF",
+      occasion: "ON THE AUSPICIOUS OCCASION OF THE NIKKAH OF",
     },
     scratch: {
       heading: "A SECRET FOR YOU",
       buttonLabel: "SCRATCH TO REVEAL",
-      caption: "✦ SCRATCH TO REVEAL OUR WEDDING DATE ✦",
+      caption: "✦ SCRATCH TO REVEAL OUR NIKKAH DATE ✦",
     },
     countdown: {
       heading: "COUNTING DOWN",
@@ -134,7 +133,7 @@ const WEDDING_CONFIG = {
     },
     note: {
       heading: "A NOTE FOR YOU",
-      body: "With hearts full of love and joy, we invite you to share in the celebration of our marriage and the beginning of our forever.",
+      body: "With hearts full of gratitude and prayer, we joyfully invite you to celebrate the sacred Nikkah ceremony and the beginning of our forever.",
     },
     blessing: {
       heading: "A BLESSING",
@@ -143,31 +142,15 @@ const WEDDING_CONFIG = {
       reference: "SURAH AR-RUM · 30:21",
     },
     findUs: {
-      heading: "FIND US · WEDDING",
+      heading: "FIND US · NIKKAH",
       openMapLabel: "Open in Maps",
       directionsLabel: "DIRECTIONS →",
       calendarLabel: "ADD TO CALENDAR",
     },
     contact: {
       heading: "CONTACT",
-      phones: [
-        {
-          display: "+91 96864 84511",
-          tel: "+919686484511",
-          subtitle: "FOR ANY ENQUIRIES",
-        },
-        {
-          display: "+91 70222 60437",
-          tel: "+917022260437",
-          subtitle: "FOR ANY ENQUIRIES",
-        },
-      ],
-      whatsapp: {
-        title: "WhatsApp",
-        subtitle: "SEND YOUR WISHES & DUAS",
-        number: "919686484511",
-        buttonLabel: "MESSAGE →",
-      },
+      phones: [],
+      whatsapp: null,
     },
     closing: {
       duaHeading: "A DUA FOR THE NEWLYWEDS",
@@ -175,7 +158,7 @@ const WEDDING_CONFIG = {
       translation: "“May Allah bless you both, shower His blessings upon you, and unite you in goodness.”",
       closingNote: "Kindly remember us in your duas",
       shareLabel: "SHARE THE INVITATION",
-      footer: "CREATED WITH LOVE",
+      footer: "BUILT WITH LOVE BY INVITEGRAM",
     },
   },
 };

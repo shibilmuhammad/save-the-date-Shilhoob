@@ -722,6 +722,12 @@ body.is-intro-active .petals-canvas--global {
   flex-wrap: nowrap;
 }
 
+.couple-pair:only-child {
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(2px, 0.8svh, 5px);
+}
+
 .couple-pair .name-item {
   font-family: var(--font-serif);
   font-style: italic;
@@ -731,6 +737,11 @@ body.is-intro-active .petals-canvas--global {
   color: var(--burgundy);
   letter-spacing: 0.01em;
   white-space: nowrap;
+}
+
+.couple-pair:only-child .name-item {
+  font-size: clamp(1.48rem, 6.2vw, 2.04rem);
+  text-align: center;
 }
 
 .pair-amp {
@@ -785,9 +796,9 @@ html.has-motion [data-couple-stage="hero"] .pair-amp {
 html.has-motion [data-couple-stage="hero"] .couple-pair:first-of-type .name-item:first-child { transition-delay: 0s; }
 html.has-motion [data-couple-stage="hero"] .couple-pair:first-of-type .pair-amp { transition-delay: 0.14s; }
 html.has-motion [data-couple-stage="hero"] .couple-pair:first-of-type .name-item:last-child { transition-delay: 0.26s; }
-html.has-motion [data-couple-stage="hero"] .couple-pair:last-of-type .name-item:first-child { transition-delay: 0.42s; }
-html.has-motion [data-couple-stage="hero"] .couple-pair:last-of-type .pair-amp { transition-delay: 0.54s; }
-html.has-motion [data-couple-stage="hero"] .couple-pair:last-of-type .name-item:last-child { transition-delay: 0.66s; }
+html.has-motion [data-couple-stage="hero"] .couple-pair:last-of-type:not(:first-of-type) .name-item:first-child { transition-delay: 0.42s; }
+html.has-motion [data-couple-stage="hero"] .couple-pair:last-of-type:not(:first-of-type) .pair-amp { transition-delay: 0.54s; }
+html.has-motion [data-couple-stage="hero"] .couple-pair:last-of-type:not(:first-of-type) .name-item:last-child { transition-delay: 0.66s; }
 
 html.has-motion [data-couple-stage="hero"].is-names-visible .name-item,
 html.has-motion [data-couple-stage="hero"].is-names-visible .pair-amp {
@@ -806,8 +817,8 @@ html.has-motion [data-couple-stage="card"] .couple-pair:first-of-type .pair-amp 
              scale(calc(0.94 + var(--p-pair-1, 1) * 0.06));
 }
 
-html.has-motion [data-couple-stage="card"] .couple-pair:last-of-type .name-item,
-html.has-motion [data-couple-stage="card"] .couple-pair:last-of-type .pair-amp {
+html.has-motion [data-couple-stage="card"] .couple-pair:last-of-type:not(:first-of-type) .name-item,
+html.has-motion [data-couple-stage="card"] .couple-pair:last-of-type:not(:first-of-type) .pair-amp {
   opacity: var(--p-pair-2, 1);
   filter: blur(5px);
   transition: filter 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.14s;
@@ -843,7 +854,7 @@ html.has-motion [data-couple-stage].is-gold-sweep .name-item {
   animation: foilGoldSweep 1.35s cubic-bezier(0.25, 1, 0.5, 1) forwards;
 }
 
-html.has-motion [data-couple-stage].is-gold-sweep .couple-pair:last-of-type .name-item {
+html.has-motion [data-couple-stage].is-gold-sweep .couple-pair:last-of-type:not(:first-of-type) .name-item {
   animation-delay: 0.18s;
 }
 
@@ -1699,6 +1710,10 @@ html.has-motion .btn-closing-share svg {
   font-size: clamp(1.38rem, 5.2vw, 1.72rem);
 }
 
+.couple-pair--card:only-child .name-item {
+  font-size: clamp(1.34rem, 5.4vw, 1.72rem);
+}
+
 .couple-pair--card .pair-amp {
   font-size: clamp(1.06rem, 3.8vw, 1.3rem);
 }
@@ -2212,6 +2227,7 @@ html.has-motion .wax-seal {
 
 .closing-names__pair {
   display: block;
+  text-align: center;
 }
 
 .closing-date {
@@ -2316,8 +2332,24 @@ html.has-motion .wax-seal {
   margin-top: 10px;
   font-family: var(--font-display);
   font-size: 0.52rem;
+  line-height: 1.85;
   letter-spacing: 0.22em;
   color: rgba(243, 223, 194, 0.52);
+  text-align: center;
+}
+
+.closing-footer__link {
+  color: rgba(230, 198, 140, 0.78);
+  text-decoration: none;
+  letter-spacing: 0.16em;
+  transition: color 0.25s ease;
+}
+
+.closing-footer__link:hover,
+.closing-footer__link:focus-visible {
+  color: #f3dfc2;
+  text-decoration: underline;
+  outline: none;
 }
 
 /* Scroll-Driven Card Entrance & Staggered Countdown Tiles */
